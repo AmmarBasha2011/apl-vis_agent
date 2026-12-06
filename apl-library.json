@@ -1,0 +1,20 @@
+{
+  "name": "vis_agent",
+  "package": "vis-agent",
+  "version": "1.0.0",
+  "title": "مكتبة vis_agent — مكتبة blockether للغة APL للغة APL",
+  "description": "مكتبة blockether للغة APL. كلمات عربية للغة APL تلف حزمة blockether.",
+  "entry": "vis_agent_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "vis-agent"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "vis_agent"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-vis_agent"
+}
